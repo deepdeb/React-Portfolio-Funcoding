@@ -1,0 +1,25 @@
+.middle::before {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-30%);
+}
+
+.yellow-inverse {
+    background: var(--accent-clr);
+    color: var(--fix-clr);
+    border: 0.1rem solid var(--accent-clr);
+    transition: 0.3s ease-in-out;
+}
+
+.yellow-inverse:hover {
+    background: transparent;
+    color: var(--accent-clr);
+}
+
+.p-bottom-1 {
+    padding-bottom: 1rem;
+}
+
+.institute-group {
+    flex-basis: 300px;
+}
